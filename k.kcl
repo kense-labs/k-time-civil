@@ -1,6 +1,6 @@
 package {
     name = "time_civil"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0046 K 公历日期 (基础库 / 时间与日历)"
